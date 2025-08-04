@@ -7,7 +7,7 @@ spring:
   
   ai:
     openai:
-      api-key: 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
+      api-key: ${OPENAI_API_KEY}  # Use env variable instead
       chat:
         options:
           model: gpt-4
