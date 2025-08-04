@@ -1,0 +1,34 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hr-faq-chatbot
+  
+  ai:
+    openai:
+      api-key: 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
+      chat:
+        options:
+          model: gpt-4
+          temperature: 0.2
+          max-tokens: 500
+          top-p: 0.9
+          frequency-penalty: 0.0
+          presence-penalty: 0.0
+
+    model:
+      chat: openai
+
+logging:
+  level:
+    root: INFO
+    com.example.hrfqachatbot: DEBUG
+    org.springframework.ai: INFO
+    org.springframework.web: INFO
+    org.springframework.boot: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/hr-faq-chatbot.log 
